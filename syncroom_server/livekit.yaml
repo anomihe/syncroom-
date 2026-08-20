@@ -1,0 +1,10 @@
+# Self-hosted Livekit config — syncroom_master_prompt.md Section 11.
+# Do not commit real production keys here; this file is for local dev via
+# docker-compose.yaml. Staging/production should use a secrets-managed copy.
+port: 7880
+rtc:
+  tcp_port: 7881
+  udp_port: 7882
+  use_external_ip: true
+keys:
+  NYdMlK1qogwPvShkf874BVUMazbqyr3W: d9PjDzEBJJs-NHCmd4giQmC7iydAZeOGJSHGUMIK834

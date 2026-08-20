@@ -1,0 +1,22 @@
+### Provisioned, inactive at launch — gated by
+### FeatureFlagsService.paymentsEnabled().
+class: RoomPayment
+table: room_payments
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  userId: UuidValue
+  amountKobo: int
+  currency: String
+  provider: PaymentProvider
+  providerReference: String
+  status: PaymentStatus
+  createdAt: DateTime, default=now
+  completedAt: DateTime?
+
+indexes:
+  room_payments_room_id:
+    fields: roomId
+  room_payments_provider_reference:
+    fields: providerReference
+    unique: true

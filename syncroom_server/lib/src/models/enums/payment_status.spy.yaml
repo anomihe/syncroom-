@@ -1,0 +1,6 @@
+enum: PaymentStatus
+serialized: byName
+values:
+  - pending
+  - completed
+  - refunded

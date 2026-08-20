@@ -1,0 +1,9 @@
+### Cached in Redis at `room:{roomId}:playback`, refreshed by the host's
+### 5s heartbeat (Section 13). Used to give rejoining clients an accurate
+### position without waiting for the next playback.play broadcast.
+class: PlaybackState
+fields:
+  trackId: UuidValue?
+  positionMs: double
+  isPlaying: bool
+  updatedAt: DateTime

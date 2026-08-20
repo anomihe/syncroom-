@@ -1,0 +1,11 @@
+### Per-user app preferences, embedded on [AppUserProfile].
+class: UserSettings
+fields:
+  defaultMuted: bool, defaultModel=true
+  preferredAudioQuality: String?
+  showInDiscovery: bool, defaultModel=true
+  allowFriendRequests: bool, defaultModel=true
+  notifyOnRoomInvite: bool, defaultModel=true
+  notifyOnFriendOnline: bool, defaultModel=true
+  notifyOnScheduledRoom: bool, defaultModel=true
+  interests: List<String>?

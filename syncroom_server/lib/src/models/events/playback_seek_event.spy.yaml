@@ -1,0 +1,4 @@
+class: PlaybackSeekEvent
+extends: RoomEvent
+fields:
+  positionMs: double

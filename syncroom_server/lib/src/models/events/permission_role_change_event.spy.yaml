@@ -1,0 +1,5 @@
+class: PermissionRoleChangeEvent
+extends: RoomEvent
+fields:
+  targetUserId: UuidValue
+  newRole: MemberRole

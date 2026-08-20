@@ -1,0 +1,10 @@
+### Preset paid-room entry price tiers. Provisioned but inactive until
+### PAYMENTS_ENABLED is flipped on.
+enum: PriceTier
+serialized: byName
+values:
+  - tier1
+  - tier2
+  - tier3
+  - tier4
+  - tier5

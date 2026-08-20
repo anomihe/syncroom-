@@ -1,0 +1,6 @@
+class: PlaybackPlayEvent
+extends: RoomEvent
+fields:
+  trackId: UuidValue
+  positionMs: double
+  serverTimeMs: double

@@ -1,0 +1,16 @@
+### Desktop DJ booth session — v2 feature, table created now so the schema
+### is stable ahead of time.
+class: DJSet
+table: dj_sets
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  hostId: UuidValue
+  roomId: UuidValue
+  startedAt: DateTime, default=now
+  endedAt: DateTime?
+  trackIds: List<String>
+  analytics: DJSetAnalytics
+
+indexes:
+  dj_sets_room_id:
+    fields: roomId

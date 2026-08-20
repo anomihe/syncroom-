@@ -1,0 +1,4 @@
+class: PermissionRoomUpdateEvent
+extends: RoomEvent
+fields:
+  permissions: RoomPermissions

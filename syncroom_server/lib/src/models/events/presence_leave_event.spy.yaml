@@ -1,0 +1,3 @@
+### fromUserId is who left.
+class: PresenceLeaveEvent
+extends: RoomEvent

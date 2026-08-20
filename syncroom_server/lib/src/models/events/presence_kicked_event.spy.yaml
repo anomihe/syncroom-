@@ -1,0 +1,7 @@
+### fromUserId is the host/co-host who removed them; [kickedUserId] is who
+### was removed — see syncroom_master_prompt.md's presence table
+### ("Kicked by host" -> "You were removed from this room" screen).
+class: PresenceKickedEvent
+extends: RoomEvent
+fields:
+  kickedUserId: UuidValue

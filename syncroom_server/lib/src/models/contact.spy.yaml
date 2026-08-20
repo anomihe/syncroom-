@@ -1,0 +1,16 @@
+class: Contact
+table: contacts
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  userId: UuidValue
+  contactUserId: UuidValue
+  status: ContactStatus
+  createdAt: DateTime, default=now
+  acceptedAt: DateTime?
+
+indexes:
+  contacts_user_contact_unique:
+    fields: userId, contactUserId
+    unique: true
+  contacts_contact_user_id:
+    fields: contactUserId

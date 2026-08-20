@@ -1,0 +1,6 @@
+### A DJ synced one deck's tempo to the other — `pitchRatio` is the
+### playback-speed multiplier that was applied.
+class: DjSyncEvent
+extends: RoomEvent
+fields:
+  pitchRatio: double

@@ -1,0 +1,4 @@
+class: PermissionForceMuteEvent
+extends: RoomEvent
+fields:
+  targetUserId: UuidValue

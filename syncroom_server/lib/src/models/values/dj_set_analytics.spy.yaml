@@ -1,0 +1,6 @@
+class: DJSetAnalytics
+fields:
+  peakListenerCount: int, defaultModel=0
+  totalUniqueListeners: int, defaultModel=0
+  reactionsCount: Map<String, int>?
+  dropOffPoints: List<ListenerDropOffPoint>?

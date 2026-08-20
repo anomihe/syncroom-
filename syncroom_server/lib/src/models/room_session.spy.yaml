@@ -1,0 +1,18 @@
+### Last known playback position for a user in a room, updated by a client
+### heartbeat. Powers the "Continue listening" resume card.
+class: RoomSession
+table: room_sessions
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  userId: UuidValue
+  lastTrackId: UuidValue?
+  lastPositionMs: double?
+  lastActiveAt: DateTime, default=now
+
+indexes:
+  room_sessions_user_id:
+    fields: userId
+  room_sessions_room_user_unique:
+    fields: roomId, userId
+    unique: true

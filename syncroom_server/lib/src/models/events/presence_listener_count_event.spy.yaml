@@ -1,0 +1,4 @@
+class: PresenceListenerCountEvent
+extends: RoomEvent
+fields:
+  count: int

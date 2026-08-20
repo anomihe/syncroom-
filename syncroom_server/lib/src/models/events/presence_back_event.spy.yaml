@@ -1,0 +1,3 @@
+### fromUserId's grayed-out avatar should return to normal.
+class: PresenceBackEvent
+extends: RoomEvent

@@ -1,0 +1,7 @@
+### Bundles a [ScheduledRoom] with the host's profile — the home screen's
+### "Upcoming sets" section (Section 17) needs a display name to render, and
+### [ScheduledRoom] only carries hostId.
+class: UpcomingSetDetail
+fields:
+  scheduledRoom: ScheduledRoom
+  host: AppUserProfile

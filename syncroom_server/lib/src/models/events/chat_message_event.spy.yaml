@@ -1,0 +1,10 @@
+### Covers both user text messages and server-authored system notices
+### (e.g. "Chidi joined") — [type] tells the client which style to render
+### without a round-trip. fromUserId is null for system notices.
+class: ChatMessageEvent
+extends: RoomEvent
+fields:
+  messageId: UuidValue
+  content: String
+  type: ChatMessageType
+  sentAt: DateTime

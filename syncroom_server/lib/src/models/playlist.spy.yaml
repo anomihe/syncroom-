@@ -1,0 +1,15 @@
+class: Playlist
+table: playlists
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  userId: UuidValue
+  name: String
+  description: String?
+  coverImageUrl: String?
+  isPublic: bool, defaultModel=false
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  playlists_user_id:
+    fields: userId

@@ -1,0 +1,14 @@
+class: ChatMessage
+table: chat_messages
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  userId: UuidValue
+  content: String
+  type: ChatMessageType
+  sentAt: DateTime, default=now
+  isDeleted: bool, defaultModel=false
+
+indexes:
+  chat_messages_room_id:
+    fields: roomId

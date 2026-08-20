@@ -1,0 +1,35 @@
+class: Room
+table: rooms
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  name: String
+  description: String?
+  coverImageUrl: String?
+  hostId: UuidValue
+  status: RoomStatus
+  type: RoomType
+  maxListeners: int, defaultModel=0
+  createdAt: DateTime, default=now
+  endedAt: DateTime?
+  scheduledAt: DateTime?
+  defaultPermissions: RoomPermissions
+  lastPlayedTrackId: UuidValue?
+  lastPlayedPositionMs: double?
+
+  ### Paid room fields — provisioned, inactive until PAYMENTS_ENABLED=true.
+  isPaidRoom: bool, defaultModel=false
+  priceTier: PriceTier?
+  entryPriceKobo: int?
+  paystackPlanCode: String?
+
+  ### Short shareable code, e.g. "SYNC-A7X2".
+  inviteCode: String
+
+indexes:
+  rooms_invite_code:
+    fields: inviteCode
+    unique: true
+  rooms_host_id:
+    fields: hostId
+  rooms_status:
+    fields: status

@@ -1,0 +1,6 @@
+### An accepted friend who currently has an active `RoomMember` row
+### somewhere — backs "Friends online now" on the home screen (Section 17).
+class: OnlineFriend
+fields:
+  profile: AppUserProfile
+  roomId: UuidValue

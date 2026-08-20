@@ -1,0 +1,14 @@
+### One row per DJ booth action in a room — crossfade moves, tempo syncs,
+### track loads. Backs [DjEndpoint.getAnalyticsSummary].
+class: DjSessionEvent
+table: dj_session_events
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  userId: UuidValue
+  actionType: DjActionType
+  createdAt: DateTime, default=now
+
+indexes:
+  dj_session_events_room_id:
+    fields: roomId

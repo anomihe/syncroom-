@@ -1,0 +1,12 @@
+### Host-configurable guest permission set, embedded on [Room].
+### RoomMember.overridePermissions can override individual flags per member.
+class: RoomPermissions
+fields:
+  guestsCanPause: bool, defaultModel=false
+  guestsCanSkip: bool, defaultModel=false
+  guestsCanAddToQueue: bool, defaultModel=true
+  guestsCanSpeak: bool, defaultModel=false
+  guestsCanChat: bool, defaultModel=true
+  guestsCanReact: bool, defaultModel=true
+  joinMuted: bool, defaultModel=true
+  handRaiseEnabled: bool, defaultModel=true

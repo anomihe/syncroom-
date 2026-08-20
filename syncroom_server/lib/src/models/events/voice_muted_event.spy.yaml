@@ -1,0 +1,4 @@
+### Avatar-state signal only — actual audio routing goes through Livekit,
+### not this event stream. fromUserId is who muted.
+class: VoiceMutedEvent
+extends: RoomEvent

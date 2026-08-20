@@ -1,0 +1,20 @@
+### [streamUrl] is only permanent for podcast/upload sources. YouTube stream
+### URLs expire (~6h) and are resolved fresh at play time — never persisted.
+class: Track
+table: tracks
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  source: TrackSource
+  sourceId: String
+  title: String
+  artist: String?
+  albumArt: String?
+  durationMs: int
+  streamUrl: String?
+  addedAt: DateTime, default=now
+  addedByUserId: UuidValue
+  bpm: double?
+
+indexes:
+  tracks_source_source_id:
+    fields: source, sourceId

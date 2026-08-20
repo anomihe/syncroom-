@@ -1,0 +1,12 @@
+class: PlaylistItem
+table: playlist_items
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  playlistId: UuidValue
+  trackId: UuidValue
+  position: int
+  addedAt: DateTime, default=now
+
+indexes:
+  playlist_items_playlist_id:
+    fields: playlistId

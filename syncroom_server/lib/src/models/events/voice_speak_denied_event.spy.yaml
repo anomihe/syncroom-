@@ -1,0 +1,4 @@
+class: VoiceSpeakDeniedEvent
+extends: RoomEvent
+fields:
+  targetUserId: UuidValue

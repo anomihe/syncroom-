@@ -1,0 +1,14 @@
+class: QueueItem
+table: queue_items
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  trackId: UuidValue
+  position: int
+  addedByUserId: UuidValue
+  addedAt: DateTime, default=now
+  played: bool, defaultModel=false
+
+indexes:
+  queue_items_room_id:
+    fields: roomId

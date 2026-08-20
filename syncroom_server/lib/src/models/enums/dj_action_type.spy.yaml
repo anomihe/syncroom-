@@ -1,0 +1,7 @@
+### One row per logged DJ booth action — backs simple DJ session analytics.
+enum: DjActionType
+serialized: byName
+values:
+  - crossfade
+  - tempoSync
+  - trackLoad

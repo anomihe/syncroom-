@@ -1,0 +1,6 @@
+### Floating emoji — client animates it upward over the room screen.
+class: ReactionEmojiEvent
+extends: RoomEvent
+fields:
+  emoji: String
+  fromDisplayName: String

@@ -1,0 +1,26 @@
+### One row per (room, user). Kept across disconnects with [presenceStatus]
+### tracking network state — see the network resilience spec (Section 13).
+class: RoomMember
+table: room_members
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  roomId: UuidValue
+  userId: UuidValue
+  role: MemberRole
+  isMuted: bool, defaultModel=true
+  isDeafened: bool, defaultModel=false
+  hasRaisedHand: bool, defaultModel=false
+  joinedAt: DateTime, default=now
+  leftAt: DateTime?
+  hasPaidEntry: bool, defaultModel=false
+  overridePermissions: Map<String, bool>?
+  presenceStatus: MemberPresenceStatus
+  disconnectedAt: DateTime?
+  lastKnownPositionMs: double?
+
+indexes:
+  room_members_room_user_unique:
+    fields: roomId, userId
+    unique: true
+  room_members_room_id:
+    fields: roomId

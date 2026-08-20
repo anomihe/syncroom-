@@ -1,0 +1,4 @@
+### fromUserId's avatar should gray out client-side — see network resilience
+### spec (Section 13). Fired on Level 2/3 disconnect, not on brief blips.
+class: PresenceAwayEvent
+extends: RoomEvent

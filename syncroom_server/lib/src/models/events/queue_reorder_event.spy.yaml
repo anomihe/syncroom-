@@ -1,0 +1,5 @@
+class: QueueReorderEvent
+extends: RoomEvent
+fields:
+  queueItemId: UuidValue
+  newPosition: int

@@ -1,0 +1,36 @@
+name: syncroom_dsp
+description: "Utility to build Rust code"
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  ffi: ^2.0.2
+  ffigen: ^11.0.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  plugin:
+    platforms:
+      # Desktop-only — see syncroom_master_prompt.md's DJ booth section.
+      # Deliberately not declared for android/ios: this plugin has never
+      # been cross-compiled for those targets (no Android NDK/Rust
+      # targets, no iOS toolchain set up here), and declaring support
+      # would make Flutter try to build it for those platforms too,
+      # failing the whole app build for a feature mobile doesn't use.
+      linux:
+        ffiPlugin: true
+      macos:
+        ffiPlugin: true
+      windows:
+        ffiPlugin: true

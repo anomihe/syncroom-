@@ -1,0 +1,9 @@
+### Tracks network presence within a room so brief disconnects gray out an
+### avatar instead of removing the member — see the network resilience spec.
+enum: MemberPresenceStatus
+serialized: byName
+values:
+  - active
+  - away
+  - left
+  - kicked

@@ -1,0 +1,13 @@
+### Full room state sent to a client right after subscribing or rejoining —
+### see the network resilience spec (Section 13). Not persisted itself.
+class: RoomSnapshot
+fields:
+  room: Room
+  members: List<RoomMember>
+  queue: List<QueueItem>
+  ### Every [Track] referenced by [queue] or `room.lastPlayedTrackId` — the
+  ### queue only carries track ids, so the client would otherwise have no
+  ### way to render titles/art without an extra round trip.
+  tracks: List<Track>
+  recentChat: List<ChatMessage>
+  playback: PlaybackState?

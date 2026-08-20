@@ -1,0 +1,8 @@
+### A [Playlist] bundled with its items and their resolved [Track] objects —
+### mirrors how [RoomSnapshot] bundles a room's queue, for the same reason:
+### [PlaylistItem] only carries a `trackId`.
+class: PlaylistDetail
+fields:
+  playlist: Playlist
+  items: List<PlaylistItem>
+  tracks: List<Track>

@@ -1,0 +1,5 @@
+enum: PaymentProvider
+serialized: byName
+values:
+  - paystack
+  - stripe

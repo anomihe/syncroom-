@@ -1,0 +1,5 @@
+### fromUserId is the host who deleted the message.
+class: ChatDeletedEvent
+extends: RoomEvent
+fields:
+  messageId: UuidValue

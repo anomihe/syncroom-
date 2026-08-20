@@ -1,0 +1,5 @@
+class: PermissionUserUpdateEvent
+extends: RoomEvent
+fields:
+  targetUserId: UuidValue
+  overrides: Map<String, bool>

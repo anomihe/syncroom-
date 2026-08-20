@@ -1,0 +1,7 @@
+### fromUserId is the host who approved; the payload target is implicit —
+### this event is sent on the target's channel context by RoomService, and
+### the target is identified via targetUserId.
+class: VoiceSpeakApprovedEvent
+extends: RoomEvent
+fields:
+  targetUserId: UuidValue

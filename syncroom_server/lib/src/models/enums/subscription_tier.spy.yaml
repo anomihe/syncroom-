@@ -1,0 +1,8 @@
+### Subscription tier. All limits are unlocked for every tier at launch —
+### see FeatureFlagsService.PAYMENTS_ENABLED.
+enum: SubscriptionTier
+serialized: byName
+values:
+  - free
+  - pro
+  - dj

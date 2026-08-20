@@ -1,0 +1,2 @@
+class: VoiceUnmutedEvent
+extends: RoomEvent

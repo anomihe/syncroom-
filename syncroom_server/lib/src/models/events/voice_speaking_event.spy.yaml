@@ -1,0 +1,4 @@
+class: VoiceSpeakingEvent
+extends: RoomEvent
+fields:
+  isSpeaking: bool

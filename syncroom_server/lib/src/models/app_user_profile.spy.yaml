@@ -1,0 +1,27 @@
+### App-specific profile data for a SyncRoom user. Linked 1:1 to the
+### Serverpod auth core `AuthUser` by [authUserId] — credentials, email
+### verification and social sign-in live there, not here.
+class: AppUserProfile
+table: app_user_profiles
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  authUserId: UuidValue
+  username: String
+  displayName: String
+  avatarUrl: String?
+  authProvider: AuthProviderType
+  createdAt: DateTime, default=now
+  lastSeenAt: DateTime, default=now
+  settings: UserSettings
+  tier: SubscriptionTier
+  isDJVerified: bool, defaultModel=false
+  fcmToken: String?
+  isOnline: bool, defaultModel=false
+
+indexes:
+  app_user_profiles_auth_user_id:
+    fields: authUserId
+    unique: true
+  app_user_profiles_username:
+    fields: username
+    unique: true

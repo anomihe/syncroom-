@@ -1,0 +1,9 @@
+enum: NotificationType
+serialized: byName
+values:
+  - roomInvite
+  - friendRequest
+  - friendAccepted
+  - scheduledRoomReminder
+  - friendJoinedRoom
+  - hostTransferred

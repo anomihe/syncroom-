@@ -1,0 +1,16 @@
+### [data] carries the deep-link payload, e.g. {"roomId": "..."}.
+class: AppNotification
+table: app_notifications
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  userId: UuidValue
+  type: NotificationType
+  title: String
+  body: String
+  data: Map<String, String>?
+  isRead: bool, defaultModel=false
+  createdAt: DateTime, default=now
+
+indexes:
+  app_notifications_user_id:
+    fields: userId

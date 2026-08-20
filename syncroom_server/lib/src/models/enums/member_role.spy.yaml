@@ -1,0 +1,8 @@
+enum: MemberRole
+serialized: byName
+values:
+  - host
+  - coHost
+  - dj
+  - guest
+  - listener

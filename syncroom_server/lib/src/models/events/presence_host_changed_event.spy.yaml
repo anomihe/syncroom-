@@ -1,0 +1,4 @@
+class: PresenceHostChangedEvent
+extends: RoomEvent
+fields:
+  newHostUserId: UuidValue

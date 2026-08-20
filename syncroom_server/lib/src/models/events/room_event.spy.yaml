@@ -1,0 +1,18 @@
+### Base type for everything broadcast over a room's live event stream
+### (RoomEndpoint.subscribe). Sealed so client and server can pattern-match
+### exhaustively instead of routing on a "type" string — see
+### syncroom_master_prompt.md Section 8, adapted to Serverpod's Stream<T>
+### method streaming + session.messages pub/sub instead of a hand-rolled
+### WebSocket envelope.
+class: RoomEvent
+sealed: true
+fields:
+  roomId: UuidValue
+
+  ### The user who caused this event, if any — null for system-originated
+  ### events (room ended, listener count ticks, etc.).
+  fromUserId: UuidValue?
+
+  ### Set explicitly by the server at broadcast time — never trust a
+  ### client-supplied timestamp for clock sync.
+  createdAt: DateTime

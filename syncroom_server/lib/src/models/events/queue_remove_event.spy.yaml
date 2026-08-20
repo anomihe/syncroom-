@@ -1,0 +1,4 @@
+class: QueueRemoveEvent
+extends: RoomEvent
+fields:
+  queueItemId: UuidValue

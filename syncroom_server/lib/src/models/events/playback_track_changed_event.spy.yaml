@@ -1,0 +1,5 @@
+class: PlaybackTrackChangedEvent
+extends: RoomEvent
+fields:
+  track: Track
+  positionMs: double

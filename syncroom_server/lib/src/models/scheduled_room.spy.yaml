@@ -1,0 +1,20 @@
+class: ScheduledRoom
+table: scheduled_rooms
+fields:
+  id: UuidValue?, defaultPersist=random_v7
+  hostId: UuidValue
+  title: String
+  description: String?
+  coverImageUrl: String?
+  scheduledAt: DateTime
+  preloadedPlaylistId: UuidValue?
+  isPaid: bool, defaultModel=false
+  priceTier: PriceTier?
+  rsvpCount: int, defaultModel=0
+  rsvpUserIds: List<String>
+
+indexes:
+  scheduled_rooms_host_id:
+    fields: hostId
+  scheduled_rooms_scheduled_at:
+    fields: scheduledAt

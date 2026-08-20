@@ -1,0 +1,4 @@
+class: PresenceJoinEvent
+extends: RoomEvent
+fields:
+  role: MemberRole

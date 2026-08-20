@@ -1,0 +1,3 @@
+exception: NotRoomMemberException
+fields:
+  message: String

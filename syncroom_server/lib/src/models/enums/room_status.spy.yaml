@@ -1,0 +1,6 @@
+enum: RoomStatus
+serialized: byName
+values:
+  - active
+  - ended
+  - scheduled

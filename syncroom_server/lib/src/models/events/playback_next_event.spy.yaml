@@ -1,0 +1,4 @@
+class: PlaybackNextEvent
+extends: RoomEvent
+fields:
+  track: Track

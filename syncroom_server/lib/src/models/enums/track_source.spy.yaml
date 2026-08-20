@@ -1,0 +1,7 @@
+enum: TrackSource
+serialized: byName
+values:
+  - youtube
+  - podcast
+  - upload
+  - spotify

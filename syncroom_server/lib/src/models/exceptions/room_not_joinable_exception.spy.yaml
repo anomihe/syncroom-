@@ -1,0 +1,3 @@
+exception: RoomNotJoinableException
+fields:
+  message: String

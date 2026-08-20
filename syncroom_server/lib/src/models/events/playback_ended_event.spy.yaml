@@ -1,0 +1,3 @@
+### Queue exhausted — no more tracks to play.
+class: PlaybackEndedEvent
+extends: RoomEvent

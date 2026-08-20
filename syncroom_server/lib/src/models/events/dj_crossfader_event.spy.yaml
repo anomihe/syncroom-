@@ -1,0 +1,5 @@
+### `position` is 0.0 (full deck A) to 1.0 (full deck B) — desktop DJ booth.
+class: DjCrossfaderEvent
+extends: RoomEvent
+fields:
+  position: double

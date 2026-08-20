@@ -1,0 +1,97 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+guest:
+  - createGuestSession:
+jwtRefresh:
+  - refreshAccessToken:
+chat:
+  - sendMessage:
+  - sendReaction:
+  - deleteMessage:
+clock:
+  - ping:
+contacts:
+  - searchUsers:
+  - sendRequest:
+  - acceptRequest:
+  - removeContact:
+  - blockUser:
+  - getContacts:
+  - getOnlineFriends:
+dj:
+  - broadcastCrossfade:
+  - broadcastSync:
+  - logTrackLoad:
+  - getAnalyticsSummary:
+livekit:
+  - getToken:
+notifications:
+  - getMyNotifications:
+  - unreadCount:
+  - markRead:
+  - markAllRead:
+  - registerFcmToken:
+payment:
+  - initiatePayment:
+  - hasCompletedPayment:
+permission:
+  - updateRoomPermissions:
+  - updateMemberOverrides:
+  - changeRole:
+  - kickMember:
+  - forceMute:
+playback:
+  - play:
+  - pause:
+  - seek:
+  - next:
+  - sendHeartbeat:
+playlist:
+  - createPlaylist:
+  - getMyPlaylists:
+  - getPlaylist:
+  - updatePlaylist:
+  - deletePlaylist:
+  - addTrack:
+  - removeTrack:
+  - reorderTrack:
+queue:
+  - add:
+  - remove:
+  - reorder:
+room:
+  - createRoom:
+  - getRoom:
+  - getRoomByInviteCode:
+  - getMyRooms:
+  - joinRoom:
+  - leaveRoom:
+  - endRoom:
+  - getSnapshot:
+  - subscribe:
+roomSession:
+  - heartbeat:
+  - getLastSession:
+schedule:
+  - createScheduledSet:
+  - getUpcomingSets:
+  - cancelScheduledSet:
+userProfile:
+  - getMyProfile:
+  - getProfilesByIds:
+  - isUsernameAvailable:
+  - completeOnboarding:
+  - updateInterests:
+voiceUi:
+  - setMuted:
+  - setSpeaking:
+  - raiseHand:
+  - approveSpeak:
+  - denySpeak:

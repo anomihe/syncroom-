@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "syncroom_flutter",
+            "cwd": "${workspaceFolder}/syncroom_flutter",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "syncroom_server",
+            "cwd": "${workspaceFolder}/syncroom_server",
+            "request": "launch",
+            "type": "dart",
+            "preLaunchTask": "docker_compose_up",
+            "program": "bin/main.dart",
+            "env": {
+                "SERVERPOD_PASSWORD_database": "Ry9Ho7_vFnEWE-TZqaRKFkWZVdYCc88C"
+            },
+            "args": [
+                "--apply-migrations"
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "syncroom (full stack)",
+            "configurations": [
+                "syncroom_server",
+                "syncroom_flutter"
+            ],
+            "presentation": {
+                "order": 1
+            }
+        }
+    ]
+}

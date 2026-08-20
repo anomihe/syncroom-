@@ -1,0 +1,6 @@
+class: QueueAddEvent
+extends: RoomEvent
+fields:
+  queueItemId: UuidValue
+  track: Track
+  position: int

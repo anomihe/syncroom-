@@ -1,0 +1,3 @@
+### fromUserId is requesting to speak.
+class: VoiceHandRaiseEvent
+extends: RoomEvent

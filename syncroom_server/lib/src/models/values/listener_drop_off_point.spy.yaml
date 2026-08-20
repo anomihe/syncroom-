@@ -1,0 +1,4 @@
+class: ListenerDropOffPoint
+fields:
+  positionMs: double
+  listenerCount: int

@@ -1,0 +1,10 @@
+### Which identity provider the user signed up with. Denormalized for UI
+### display only — the Serverpod auth core module is the source of truth
+### for actual authentication.
+enum: AuthProviderType
+serialized: byName
+values:
+  - email
+  - google
+  - apple
+  - guest

@@ -1,0 +1,8 @@
+### Bundles a [RoomSession] with what the home screen's "Continue listening"
+### card needs to render (Section 17) — [RoomSession] only carries ids.
+class: LastSessionDetail
+fields:
+  session: RoomSession
+  room: Room
+  track: Track?
+  activeListenerCount: int

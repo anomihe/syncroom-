@@ -1,0 +1,4 @@
+class: PlaybackPauseEvent
+extends: RoomEvent
+fields:
+  positionMs: double
